@@ -1,0 +1,1 @@
+Proactive Lifestyle Fitness of Katy, TX - [Katy, TX Personal Training](https://www.proactivelifestyle.com/), Gym, and [Isometric Training](https://www.proactivelifestyle.com/isophit/).  Based in Katy, TX but serving Houston, TX and all surrounding areas!  Visit us at our gym at 811 S. Mason Rd. Suite 116, Katy, TX 77450 or call us any time at 281-599-3100.
